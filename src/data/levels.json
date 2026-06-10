@@ -1,0 +1,258 @@
+[
+  {
+    "id": 1,
+    "name": "初学烘焙",
+    "description": "在稳定的抹刀平台上练习叠蛋糕",
+    "platform": {
+      "type": "spatula",
+      "width": 200,
+      "height": 20,
+      "x": 0,
+      "moveType": "static",
+      "moveSpeed": 0,
+      "moveRange": 0
+    },
+    "cake": {
+      "width": 80,
+      "height": 40,
+      "spawnX": 0,
+      "spawnY": -300,
+      "colors": ["#FF6B9D", "#FF8E8E", "#FFB347", "#87CEEB", "#98D8C8", "#DDA0DD"]
+    },
+    "obstacles": [],
+    "scoring": {
+      "stars": {
+        "height": [300, 500, 700],
+        "pieces": [5, 8, 12],
+        "time": [60, 45, 30]
+      }
+    },
+    "topple": {
+      "angleThreshold": 0.5,
+      "checkDelay": 1000
+    },
+    "gravity": 1
+  },
+  {
+    "id": 2,
+    "name": "精准控制",
+    "description": "平台变小，需要更精准的落点",
+    "platform": {
+      "type": "spatula",
+      "width": 150,
+      "height": 20,
+      "x": 0,
+      "moveType": "static",
+      "moveSpeed": 0,
+      "moveRange": 0
+    },
+    "cake": {
+      "width": 70,
+      "height": 35,
+      "spawnX": 0,
+      "spawnY": -300,
+      "colors": ["#FF6B9D", "#FF8E8E", "#FFB347", "#87CEEB", "#98D8C8", "#DDA0DD"]
+    },
+    "obstacles": [],
+    "scoring": {
+      "stars": {
+        "height": [350, 550, 750],
+        "pieces": [6, 10, 14],
+        "time": [55, 40, 25]
+      }
+    },
+    "topple": {
+      "angleThreshold": 0.45,
+      "checkDelay": 1000
+    },
+    "gravity": 1
+  },
+  {
+    "id": 3,
+    "name": "移动挑战",
+    "description": "抹刀平台开始缓慢移动",
+    "platform": {
+      "type": "spatula",
+      "width": 160,
+      "height": 20,
+      "x": 0,
+      "moveType": "horizontal",
+      "moveSpeed": 1.5,
+      "moveRange": 100
+    },
+    "cake": {
+      "width": 70,
+      "height": 35,
+      "spawnX": 0,
+      "spawnY": -300,
+      "colors": ["#FF6B9D", "#FF8E8E", "#FFB347", "#87CEEB", "#98D8C8", "#DDA0DD"]
+    },
+    "obstacles": [],
+    "scoring": {
+      "stars": {
+        "height": [400, 600, 800],
+        "pieces": [7, 11, 15],
+        "time": [50, 35, 25]
+      }
+    },
+    "topple": {
+      "angleThreshold": 0.45,
+      "checkDelay": 1000
+    },
+    "gravity": 1
+  },
+  {
+    "id": 4,
+    "name": "摇摆托盘",
+    "description": "托盘左右摆动，考验时机把握",
+    "platform": {
+      "type": "tray",
+      "width": 140,
+      "height": 25,
+      "x": 0,
+      "moveType": "swing",
+      "moveSpeed": 2,
+      "moveRange": 120
+    },
+    "cake": {
+      "width": 65,
+      "height": 35,
+      "spawnX": 0,
+      "spawnY": -300,
+      "colors": ["#FF6B9D", "#FF8E8E", "#FFB347", "#87CEEB", "#98D8C8", "#DDA0DD"]
+    },
+    "obstacles": [],
+    "scoring": {
+      "stars": {
+        "height": [400, 650, 850],
+        "pieces": [8, 12, 16],
+        "time": [50, 35, 25]
+      }
+    },
+    "topple": {
+      "angleThreshold": 0.4,
+      "checkDelay": 1000
+    },
+    "gravity": 1
+  },
+  {
+    "id": 5,
+    "name": "障碍重重",
+    "description": "摆动托盘上增加了障碍抹刀",
+    "platform": {
+      "type": "tray",
+      "width": 130,
+      "height": 25,
+      "x": 0,
+      "moveType": "swing",
+      "moveSpeed": 2.5,
+      "moveRange": 150
+    },
+    "cake": {
+      "width": 60,
+      "height": 30,
+      "spawnX": 0,
+      "spawnY": -300,
+      "colors": ["#FF6B9D", "#FF8E8E", "#FFB347", "#87CEEB", "#98D8C8", "#DDA0DD"]
+    },
+    "obstacles": [
+      {
+        "type": "spatula",
+        "width": 80,
+        "height": 15,
+        "x": -80,
+        "y": -150,
+        "moveType": "vertical",
+        "moveSpeed": 1,
+        "moveRange": 60
+      },
+      {
+        "type": "spatula",
+        "width": 80,
+        "height": 15,
+        "x": 80,
+        "y": -150,
+        "moveType": "vertical",
+        "moveSpeed": 1,
+        "moveRange": 60
+      }
+    ],
+    "scoring": {
+      "stars": {
+        "height": [450, 700, 900],
+        "pieces": [9, 13, 17],
+        "time": [45, 30, 20]
+      }
+    },
+    "topple": {
+      "angleThreshold": 0.35,
+      "checkDelay": 1000
+    },
+    "gravity": 1.1
+  },
+  {
+    "id": 6,
+    "name": "烘焙大师",
+    "description": "终极挑战：高速摆动+多重障碍",
+    "platform": {
+      "type": "tray",
+      "width": 120,
+      "height": 25,
+      "x": 0,
+      "moveType": "swing",
+      "moveSpeed": 3,
+      "moveRange": 180
+    },
+    "cake": {
+      "width": 55,
+      "height": 30,
+      "spawnX": 0,
+      "spawnY": -300,
+      "colors": ["#FF6B9D", "#FF8E8E", "#FFB347", "#87CEEB", "#98D8C8", "#DDA0DD"]
+    },
+    "obstacles": [
+      {
+        "type": "spatula",
+        "width": 70,
+        "height": 15,
+        "x": -100,
+        "y": -120,
+        "moveType": "vertical",
+        "moveSpeed": 1.5,
+        "moveRange": 80
+      },
+      {
+        "type": "spatula",
+        "width": 70,
+        "height": 15,
+        "x": 100,
+        "y": -120,
+        "moveType": "vertical",
+        "moveSpeed": 1.5,
+        "moveRange": 80
+      },
+      {
+        "type": "spatula",
+        "width": 60,
+        "height": 15,
+        "x": 0,
+        "y": -200,
+        "moveType": "horizontal",
+        "moveSpeed": 2,
+        "moveRange": 100
+      }
+    ],
+    "scoring": {
+      "stars": {
+        "height": [500, 750, 1000],
+        "pieces": [10, 15, 20],
+        "time": [40, 25, 20]
+      }
+    },
+    "topple": {
+      "angleThreshold": 0.3,
+      "checkDelay": 800
+    },
+    "gravity": 1.2
+  }
+]

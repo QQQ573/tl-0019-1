@@ -1,0 +1,19 @@
+{
+  "name": "cake-stack-game",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext js,jsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "dependencies": {
+    "matter-js": "^0.19.0",
+    "pixi.js": "^7.4.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
